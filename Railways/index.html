@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kingdoms Railways</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="menu">
+        <h1 id="title">KINGDOMS RAILWAYS</h1>
+        <div id="interface">
+            <input id="name" type="text" placeholder="WHO ARE YOU?">
+            <div id="sets">
+                <div id="difficulty">
+                    <p id="difftext">SET THE DIFFICULTY</p>
+                    <div id="diffbuts">
+                        <div id="easybutton">
+                            <button id="easy">5 X 5</button>
+                            <p>EASY</p>
+                        </div>
+                        <div id="hardbutton">
+                            <button id="hard">7 X 7</button>
+                            <p>HARD</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="buttoncol">
+                    <button id="startbut">START</button>
+                    <button id="rulesbut">RULES</button>
+                </div> 
+            </div>
+        </div>
+    </div>
+
+    <div id="gamepage">
+        <h1 id="gametitle">KINGDOMS RAILWAYS</h1>
+        <div id="gameinterface">
+            <div id="gamecontainer">
+                <p>ROUTE DESIGNER</p>
+                <p id="playername">name</p>
+                <p>ELASPED TIME</p>
+                <p id="time">00:00</p>
+            </div>
+            <div id="game">
+                <canvas width="700" height="700"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <div id="rules">
+        <p id="rulesmessage">Complete the railway! You must place rails on all avaiable spaces! They are four types of terrain!<br>
+            Empty you can place build rails on a curve or straight<br>
+            Bridge you can place rails on the bridge<br>
+            Mountain you can place rails on the turn infront of the mountain<br>
+            Oasis is a protected area you cannot place any rails<br>
+            <b>TO PLACE RAILS</b> you <b>RIGHT CLICK</b> and to <b>ROTATE</b> you <b>LEFT CLICK</b>
+        </p>
+        <button id="back">BACK</button>
+    </div>
+
+    <div id="endgame">
+        <p><b>CONGRATULATIONS YOU COMPLETED THE RAILWAY</b></p>
+        <p id="endgametime">TIME ELASPED: <b>00:00</b> </p>
+        <h1 id="leaderboardTitle">LEADERBOARD</h1>
+        <div id="leaderboard">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Player Name</th>
+                        <th>Time Elapsed</th>
+                        <th>Difficulty</th>
+                    </tr>
+                </thead>
+                <tbody id="leaderdata"></tbody>
+            </table>
+        </div>
+
+        <button id="backtomenu">To Menu</button>
+    </div>
+
+    <script src="./js/classes/Tile.js"></script>
+    <script src="./js/classes/Empty.js"></script>
+    <script src="./js/classes/Bridge.js"></script>
+    <script src="./js/classes/Mountain.js"></script>
+    <script src="./js/classes/Oasis.js"></script>
+    <script src="./js/utils/map.js"></script>
+    <script src="./js/utils/solution.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

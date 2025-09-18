@@ -1,0 +1,233 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #d5d9bc;
+    display: flex;
+    justify-content: center;
+}
+
+/* MENUPAGE */
+#menu{
+    display: grid;
+    text-align: center;
+}
+
+#title {
+    font-size: 4em;
+    font-weight: bold;
+    color: #bda56b;
+    text-shadow: 2px 2px #e6c98a;
+    margin-bottom: 20px;
+}
+
+
+#interface {
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+#name {
+    width: 80%;
+    padding: 10px;
+    font-size: 1em;
+    margin-bottom: 20px;
+    border: 2px solid #d1d5c8;
+    background-color: #fff;
+    border-radius: 15px;
+}
+
+#sets {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;  
+    gap: 20px;
+}
+
+#difficulty {
+    border: 2px solid #bda56b;;
+    background-color:  #fff;;
+    border-radius: 15px;
+    padding: 5px 50px;
+}
+
+#difftext {
+    font-size: 1em;
+    font-weight: bold;
+    color: #41452e;
+}
+#diffbuts {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 25px;
+}
+
+#easybutton,
+#hardbutton {
+    text-align: center;
+    font-size: 1em;
+    font-weight: bold;
+    color: #41452e;
+}
+
+#easybutton button,
+#hardbutton button {
+    padding: 10px 20px;
+    font-size: 1em;
+    background-color: #bda56b;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#easybutton button:hover,
+#hardbutton button:hover {
+    background-color: #a8905d;
+}
+
+#buttoncol {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+#rulesbut,
+#startbut,
+#back,
+#backtomenu {
+    padding: 15px 20px;
+    font-size: 1em;
+    background-color: #8f8f8f;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+
+#rulesbut:hover,
+#startbut:hover,
+#back:hover
+#backtomenu:hover {
+    background-color: #7a7a7a;
+}
+
+
+/* GAMEPAGE */
+#gamepage{
+    display: none;
+    text-align: center;
+}
+
+#gametitle {
+    font-size: 4em;
+    font-weight: bold;
+    color: #bda56b;
+    text-shadow: 2px 2px #e6c98a;
+    margin-bottom: 20px; 
+}
+
+#gameinterface{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
+}
+
+#gamecontainer{
+    border: 2px solid #bda56b;
+    background-color:  #fff;;
+    border-radius: 15px;
+    padding: 5px 50px;
+    font-weight: bold;
+}
+
+#playername,
+#time{
+    font-weight: bold;
+}
+
+canvas {
+    border: 2px solid #bda56b; /* Optional: add border around canvas */
+}
+
+
+
+/*RULESPAGE*/
+#rules{
+    display: none;
+    text-align: center;
+    width: 50%
+}
+
+#rulesmessage{
+    border: 2px solid #bda56b;;
+    background-color:  #fff;;
+    border-radius: 15px;
+    padding: 5px 50px;
+}
+
+/*ENDGAMEPAGE*/
+
+#endgame{
+    display: none;
+    text-align: center;
+    border: 2px solid #bda56b;;
+    background-color:  #fff;;
+    border-radius: 15px;
+    padding: 5px 50px;
+    width: 50%
+}
+
+#endgametime {
+    color: #4f3a1e;
+}
+
+#leaderboard table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+#leaderboard th,
+#leaderboard td {
+    padding: 12px;
+    border: 1px solid #bda56b;
+    text-align: center;
+}
+
+#leaderboard th {
+    background-color: #bda56b;
+    color: white;
+    font-weight: bold;
+}
+
+#leaderboard td {
+    background-color: #f2ead8;
+    color: #4f3a1e;
+}
+
+#leaderboard tr:nth-child(even) td {
+    background-color: #e0d4c1;
+}
+
+#leaderboard tr:hover td {
+    background-color: #d5c3a5;
+}
+
+#leaderboard th,
+#leaderboard td {
+    font-size: 16px;
+}
+
+#leaderboardTitle {
+    text-align: center;
+    font-size: 2em;
+    color: #4f3a1e;
+    text-shadow: 2px 2px #e6c98a;
+}
+
